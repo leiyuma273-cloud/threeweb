@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Contact - [Your Company]</title></head>
+<body>
+<h1>Contact Us</h1>
+<p>Email: sale@yourcompany.com</p>
+<p>WhatsApp: +00 000 000 000</p>
+<p>Address: [Your Address]</p>
+<p><a href="index.html">Home</a></p>
+</body>
+</html>

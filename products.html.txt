@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Products - [Your Company]</title></head>
+<body>
+<h1>Products</h1>
+<ul>
+  <li><strong>Stainless Steel Cable Ties</strong> — SS304/SS316, widths 4.6/7.9mm, tensile 80–250kg, coated options</li>
+  <li><strong>Nylon Cable Ties (PA66)</strong> — 2.5–12mm, lengths 75–1200mm, UL-rated options</li>
+  <li><strong>Stainless Steel Markers / Tags</strong> — laser engraving, sizes customizable</li>
+  <li><strong>Stainless Steel Banding & Buckles</strong> — widths 10–19mm, coil/box packaging</li>
+</ul>
+<p><a href="index.html">Back</a></p>
+</body>
+</html>

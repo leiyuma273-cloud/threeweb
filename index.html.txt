@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>[Your Company] - Cable Management Products</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif; max-width:1000px;margin:24px auto;color:#222;line-height:1.6}
+    header{border-bottom:1px solid #eee;padding-bottom:12px}
+    h1{margin:8px 0}
+    .prod{border:1px solid #f2f2f2;padding:12px;border-radius:6px;margin-bottom:12px}
+    nav a{margin-right:12px;color:#0a66c2;text-decoration:none}
+  </style>
+</head>
+<body>
+<header>
+  <h1>[Your Company]</h1>
+  <p>Professional supplier of Stainless Steel Cable Ties, Nylon Cable Ties (PA66), Cable Markers and Stainless Steel Banding.</p>
+  <nav><a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="contact.html">Contact</a></nav>
+</header>
+
+<section>
+  <h2>Featured Products</h2>
+  <div class="prod"><h3>Stainless Steel Cable Ties</h3><p>SS304 & SS316 options. Ball-lock, ladder-type, coated/uncoated. Tensile 80–250kg.</p></div>
+  <div class="prod"><h3>Nylon Cable Ties (PA66)</h3><p>UL-approved PA66, -40°C to 85°C, Standard & Heavy Duty types.</p></div>
+  <div class="prod"><h3>Stainless Steel Markers & Banding</h3><p>Laser engraving, custom sizes, buckles & banding reels.</p></div>
+</section>
+
+<section>
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li>Full product range & OEM service</li>
+    <li>Material & tensile test reports available</li>
+    <li>Fast sample & production lead time</li>
+  </ul>
+</section>
+
+<footer style="margin-top:20px;color:#555">
+  <p>Contact: <a href="mailto:sale@yourcompany.com">sale@yourcompany.com</a> | WhatsApp: +00 000 000 000</p>
+  <p>© [Your Company]</p>
+</footer>
+</body>
+</html>
